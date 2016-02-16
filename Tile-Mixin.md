@@ -8,11 +8,15 @@
 
 The **class** for custom tile MUST contain the word "tile"
 
-    <ul class="product-tile">
-      <li> ... </li>
-      <li> ... </li>
-    </ul>
+```html
+<ul class="product-tile">
+  <li> ... </li>
+  <li> ... </li>
+</ul>
+```
 
-    .product-tile {
-      @include tile(7, 4, 2);
-    }
+```sass
+.product-tile {
+  @include tile(7, 4, 2);
+}
+```
