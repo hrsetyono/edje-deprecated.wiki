@@ -16,7 +16,7 @@ The default em size is 16px. It is defined in variable `$font-size`.
 
 If the base size is not default, pass it as second parameter:
 
-```markup
+```html
 <h1 class="title">
   Hello <em>World</em>
 </h1>
@@ -40,21 +40,23 @@ If the base size is not default, pass it as second parameter:
 
 The parameter `$size` can accept pixel or keyword. Available keywords are `large`, `medium`, `small`, and `mini`. They correspond to variables defined in setting.
 
-    p {
-      color: black;
+```sass
+p {
+  color: black;
 
-      @include below(medium) {
-        color: blue;
-      }
+  @include below(medium) {
+    color: blue;
+  }
 
-      @include below(960px) {
-        color: red;
-      }
+  @include below(960px) {
+    color: red;
+  }
 
-      @include below(small) {
-        color: yellow;
-      }
-    }
+  @include below(small) {
+    color: yellow;
+  }
+}
+```
 
 **Note**
 
