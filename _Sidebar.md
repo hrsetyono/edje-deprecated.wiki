@@ -1,6 +1,6 @@
 **OVERVIEW**
 
-1. [Installation](#installation)
+1. [Installation](wiki#installation)
 1. [Getting Started](Generating-Template) - Generating template and Compiling Sass
 
 **HTML**
