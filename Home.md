@@ -24,7 +24,7 @@ SASS
 
 TEMPLATE DETAILS
 
-1. [WordPress](Wordpress)
+1. [WordPress](WordPress)
 1. [Email](Email)
 
 ## Browser Support
