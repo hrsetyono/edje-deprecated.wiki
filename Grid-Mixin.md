@@ -84,8 +84,9 @@ Collapse is also applied to the row
 <h-row class="my-row">
   ...
 </h-row>
+```
 
-// SCSS
+```sass
 .my-row {
   @include row($collapse: true);
 }
@@ -95,12 +96,14 @@ Collapse is also applied to the row
 
 You can either use `$total` parameter or fraction:
 
-    .content {
-      @include column($size: 7, $offset: 3, $total: 15);
-    }
+```sass
+.content {
+  @include column($size: 7, $offset: 3, $total: 15);
+}
 
-    // or
+// or
 
-    .content {
-      @include column($size: 7 / 15, $offset: 3 / 15);
-    }
+.content {
+  @include column($size: 7 / 15, $offset: 3 / 15);
+}
+```
