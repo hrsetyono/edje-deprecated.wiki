@@ -4,7 +4,7 @@ Other frameworks offers ready-to-use UI kits, which is a good thing. But when yo
 
 ## Table of Content
 
-1. Installation(#installation)
+1. [Installation](#installation)
 1. Generating Template
 1. [Grid System](#grid-system)
 1. [Grid System - Tile](#grid-system---tile)
@@ -13,7 +13,6 @@ Other frameworks offers ready-to-use UI kits, which is a good thing. But when yo
 1. [Adaptive Grid](#adaptive-grid)
 1. [Tile mixin](#tile-mixin)
 1. [WordPress](#wordpress)
-
 1. [Email](#email)
 
 ## Browser Support
