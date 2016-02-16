@@ -4,7 +4,7 @@ Other frameworks offers ready-to-use UI kits, which is a good thing. But when yo
 
 ## Table of Content
 
-Overview
+OVERVIEW
 
 1. [Installation](#installation)
 1. [Getting Started](Generating-Template) - Generating template and Compiling Sass
