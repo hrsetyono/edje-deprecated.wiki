@@ -5,7 +5,7 @@ Other frameworks offers ready-to-use UI kits, which is a good thing. But when yo
 ## Table of Content
 
 1. [Installation](#installation)
-1. Generating Template
+1. [Getting Started - Template and Compiling Sass](Generating-Template)
 1. [Grid System](#grid-system)
 1. [Grid System - Tile](#grid-system---tile)
 1. [Sass](#sass)
