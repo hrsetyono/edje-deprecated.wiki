@@ -8,7 +8,7 @@ Inside `assets/sass/` you will find three files: app, framework, and setting.
 
 - **framework.scss** is where you place styles that you feel can be reusable in other project.
 
-- **_setting.scss** is where you declare variables, mixins, and functions. The commented variables are the default framework setting, you can un-comment it to override the value.
+- **_setting.scss** is where you declare variables, mixins, and functions. All the commented variables are framework setting. Simply un-comment and change the value to override it.
 
 For example, we want our grid to be divided into 8. Find this line in the setting:
 
@@ -17,3 +17,5 @@ For example, we want our grid to be divided into 8. Find this line in the settin
 Become:
 
     $grid-columns : 8;
+
+Now, your maximum grid is at `large-8`.
