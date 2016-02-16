@@ -58,6 +58,7 @@ Remove the gutter.
   <h-column class="large-9 small-6"> </h-column>
   <h-column class="large-3 small-6"> </h-column>
 </h-row>
+```
 
 ![Edje Grid - Collapse](http://cdn.setyono.net/edge/grid-collapse.jpg)
 
