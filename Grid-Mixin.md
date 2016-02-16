@@ -15,23 +15,24 @@
 
 Custom grid makes the markup cleaner and easier to change.
 
-    // HTML
-    <h-row>
-      <h-column class="sidebar"></h-column>
-      <h-column class="content"></h-column>
-    </h-row>
+```html
+<h-row>
+  <h-column class="sidebar"></h-column>
+  <h-column class="content"></h-column>
+</h-row>
+```
 
+```sass
+.sidebar {
+  @include column($size: 2, $small: 4, $mini: 12);
+  // or
+  @include column(2, 4, 12);
+}
 
-    // SCSS
-    .sidebar {
-      @include column($size: 2, $small: 4, $mini: 12);
-      // or
-      @include column(2, 4, 12);
-    }
-
-    .main {
-      @include column(10, 8, 12);
-    }
+.main {
+  @include column(10, 8, 12);
+}
+```
 
 **Note**:
 
@@ -41,17 +42,18 @@ Custom grid makes the markup cleaner and easier to change.
 
 Custom gutter is applied to the row
 
-    // HTML
-    <h-row class="my-row">
-      <h-column class="large-3"></h-column>
-      <h-column class="large-9"></h-column>
-    </h-row>
+```html
+<h-row class="my-row">
+  <h-column class="large-3"></h-column>
+  <h-column class="large-9"></h-column>
+</h-row>
+```
 
-
-    // SCSS
-    .my-row {
-      @include row($gutter: 50px);
-    }
+```sass
+.my-row {
+  @include row($gutter: 50px);
+}
+```
 
 ### Responsive Gutter
 
@@ -59,13 +61,15 @@ Unlike the column's sizing. There's no parameter called `small-gutter` or `mini-
 
 So, the workaround is to use media query:
 
-    .my-row {
-      @include row($gutter: 50px);
+```sass
+.my-row {
+  @include row($gutter: 50px);
 
-      @include below(small) {
-        @include row($gutter: 20px);
-      }
-    }
+  @include below(small) {
+    @include row($gutter: 20px);
+  }
+}
+```
 
 **Note**:
 
@@ -75,16 +79,17 @@ So, the workaround is to use media query:
 
 Collapse is also applied to the row
 
-    // HTML
-    <h-row class="my-row">
-      ...
-    </h-row>
+```html
+// HTML
+<h-row class="my-row">
+  ...
+</h-row>
 
-
-    // SCSS
-    .my-row {
-      @include row($collapse: true);
-    }
+// SCSS
+.my-row {
+  @include row($collapse: true);
+}
+```
 
 ### Total Columns
 
