@@ -1,0 +1,38 @@
+Edje is a lightweight Sass framework for those who craft website from scratch.
+
+Other frameworks offers ready-to-use UI kits, which is a good thing. But when you got someone who designed the mock-up for you, all those shiny blings won't be touched.
+
+## Table of Content
+
+1. Installation(#installation)
+1. Generating Template
+1. [Grid System](#grid-system)
+1. [Grid System - Tile](#grid-system---tile)
+1. [Sass](#sass)
+1. [Grid mixin](#grid-mixin)
+1. [Adaptive Grid](#adaptive-grid)
+1. [Tile mixin](#tile-mixin)
+1. [WordPress](#wordpress)
+
+1. [Email](#email)
+
+## Browser Support
+
+All modern browsers:
+
+- Chrome, Firefox, Safari, Opera
+- Android 4.0 and above
+- iOS 6.0 and above
+- IE 9 and above
+
+## Installation
+
+1. Install [Node JS](https://nodejs.org/download/).
+
+2. Install Sass and Edje by opening command prompt (as admin) and type these in succession:
+
+    npm install -g node-sass
+
+    npm install -g edje
+
+3. If you are on Windows, add `NODE_PATH` to your System Variable and set it to the `npm` installation directory. By default it should be in `C:/Users/yourname/AppData/Roaming/npm/node_modules`
