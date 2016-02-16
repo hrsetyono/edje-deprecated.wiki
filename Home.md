@@ -7,13 +7,13 @@ Other frameworks offers ready-to-use UI kits, which is a good thing. But when yo
 1. [Installation](#installation)
 1. [Getting Started](Generating-Template) - Generating template and Compiling Sass
 1. [Grid System](Grid-System)
-1. [Grid System - Tile](#grid-system---tile)
-1. [Sass](#sass)
-1. [Grid mixin](#grid-mixin)
-1. [Adaptive Grid](#adaptive-grid)
-1. [Tile mixin](#tile-mixin)
-1. [WordPress](#wordpress)
-1. [Email](#email)
+1. [Tile System](Tile-System)
+1. [Sass](Sass)
+1. [Grid Mixin](Grid-Mixin)
+1. [Adaptive Grid](Adaptive-Grid)
+1. [Tile mixin](Tile-Mixin)
+1. [WordPress](Wordpress)
+1. [Email](Email)
 
 ## Browser Support
 
