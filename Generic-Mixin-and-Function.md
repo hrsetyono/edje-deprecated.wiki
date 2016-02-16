@@ -1,30 +1,36 @@
 
 ## EM Converter
 
-    .post p {
-      font-size: em(14px);  
-    }
+```sass
+.post p {
+  font-size: em(14px);  
+}
 
-    // Result
-    .post p {
-      font-size: 0.875em;
-    }
+// Result
+.post p {
+  font-size: 0.875em;
+}
+```
 
 The default em size is 16px. It is defined in variable `$font-size`.
 
 If the base size is not default, pass it as second parameter:
 
-    <h1 class="title">
-      Hello <em>World</em>
-    </h1>
+```markup
+<h1 class="title">
+  Hello <em>World</em>
+</h1>
+```
 
-    .title {
-      font-size: em(40px);
+```sass
+.title {
+  font-size: em(40px);
 
-      em {
-        font-size: em(45px, 40px);
-      }
-    }
+  em {
+    font-size: em(45px, 40px);
+  }
+}
+```
 
 ## Media Query mixin
 
