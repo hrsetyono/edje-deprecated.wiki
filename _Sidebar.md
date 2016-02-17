@@ -2,7 +2,7 @@
 
 1. [Home](https://github.com/hrsetyono/edje/wiki)
 1. [Installation](https://github.com/hrsetyono/edje/wiki#installation)
-1. [Getting Started](Generating-Template) - Generating template and Compiling Sass
+1. [Getting Started](Getting-Started) - Generating template and Compiling Sass
 
 **HTML**
 
