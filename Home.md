@@ -18,3 +18,5 @@ All modern browsers:
 2. Install Sass and Edje by opening command prompt (as admin) and type: `npm install -g node-sass` and then `npm install -g edje`
 
 3. If you are on Windows, add `NODE_PATH` to your System Variable and set it to the `npm` installation directory. By default it should be in `C:/Users/yourname/AppData/Roaming/npm/node_modules`
+
+4. Restart your PC.
