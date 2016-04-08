@@ -65,3 +65,13 @@ p {
 - *Above* means more than (`>`).
 
 - *Between* is inclusive to both (`>= smaller-size` and `<= larger-size`).
+
+## Clearfix
+
+Clear the floating of child elements. Apply this to parent element.
+
+```sass
+.wrapper {
+  @include clearfix;
+}
+```
