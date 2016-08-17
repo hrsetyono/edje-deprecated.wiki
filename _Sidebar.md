@@ -8,6 +8,7 @@
 
 1. [Grid System](Grid-System)
 1. [Tile System](Tile-System)
+1. [Visibility](Visibility)
 1. [Useful Classes](Useful-Classes)
 
 **SASS**
