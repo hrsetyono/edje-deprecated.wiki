@@ -19,7 +19,6 @@
 1. [Adaptive Grid](Adaptive-Grid)
 1. [Tile mixin](Tile-Mixin)
 
-**TEMPLATE DETAILS**
+**HELP**
 
-1. [WordPress](WordPress)
-1. [Email](Email)
+1. [Use in Existing Project](Use-in-Existing-Project)
