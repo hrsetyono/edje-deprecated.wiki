@@ -22,3 +22,7 @@
 **HELP**
 
 1. [Use in Existing Project](Use-in-Existing-Project)
+
+**TEMPLATE DETAILS**
+
+[Read it at our generator's repo](https://github.com/hrsetyono/generator-edje)
