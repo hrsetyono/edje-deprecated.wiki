@@ -1,21 +1,25 @@
-Edje is a lightweight Sass framework for those who craft website from scratch.
+# Edje Framework
 
-Other frameworks offers ready-to-use UI kits, which is a good thing. But when you got someone who designed the mock-up for you, all those shiny blings won't be touched.
+A lightweight Sass framework for creating website from scratch.
 
-## Browser Support
+Other frameworks offers ready-to-use UI kits, which is a good thing. But when you got someone who designed the mock-up for you, all those shiny blings won't be used.
 
-All modern browsers:
+Edje provides just the essential styles such as:
 
-- Chrome, Firefox, Safari, Opera
-- Android 4.0 and above
-- iOS 6.0 and above
-- IE 9 and above
+- [Grid System](https://github.com/hrsetyono/edje/wiki/Grid-System)
+- [Tile System](https://github.com/hrsetyono/edje/wiki/Tile-System)
+- [Visibility](https://github.com/hrsetyono/edje/wiki/Visibility)
+- And few others.
+
+
+Template generator available as separate package [here](https://github.com/hrsetyono/generator-edje). The installation guide below already included this.
+
 
 ## Installation
 
 **1.** Install [Node JS](https://nodejs.org/download/).
 
-**2.** There are 4 packages required. Run these commands below one by one. (Don't forget the version number when installing `node-sass`)
+**2.** There are 4 global packages required. Run these commands below one by one.
 
 ```
 npm publish -g node-sass@3.4.2
@@ -26,8 +30,7 @@ npm publish -g generator-edje
 
 **3.** If you are on Windows, add `NODE_PATH` to your System Variable and set it to the `npm` installation directory. By default it should be in `C:/Users/yourname/AppData/Roaming/npm/node_modules`
 
-**4.** Restart your PC.
-
+**4.** Test whether it's successfully installed by running the command `npm`. If not found, try restarting your PC and double-check your `NODE_PATH`.
 
 ## Getting Started
 
@@ -37,7 +40,8 @@ npm publish -g generator-edje
 
 1. Type in `yo edje` and choose the template you want from the menu.
 
-Read more at our [Generator documentation](https://github.com/hrsetyono/generator-edje).
+Read more at our [Generator's repo](https://github.com/hrsetyono/generator-edje).
+
 
 **COMPILING SASS**
 
@@ -47,6 +51,7 @@ This only works in Edje's template. [Follow this guide](https://github.com/hrset
 
 ## Sample Usage
 
+
 **GRID in HTML**
 
 ```html
@@ -55,6 +60,7 @@ This only works in Edje's template. [Follow this guide](https://github.com/hrset
   <h-column class="large-4 small-6"> </h-column>
 </h-row>  
 ```
+
 
 **SASS Media Query**
 
