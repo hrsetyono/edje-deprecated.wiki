@@ -75,3 +75,89 @@ Clear the floating of child elements. Apply this to parent element.
   @include clearfix;
 }
 ```
+
+## CSS3 Prefixer
+
+Added prefix to style that needs it. Available mixins are listed below:
+
+**TRANSFORM**
+
+- transform
+- transform-origin
+- perspective
+- perspective-origin
+
+```scss
+// Example
+.my-div {
+  @include transform(translateX(10px) translateY(50%) );
+  @include transform-origin(top center);
+}
+```
+
+**ANIMATION**
+
+```scss
+animate()
+  $name     - the animation name
+  @content  - the keyframes
+
+
+// Example
+@include animate("fadeIn") {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+    @include transform(none);
+  }
+}
+```
+
+```html
+<!-- Add the name as class, in conjunction with `.animated` -->
+<div class="animated fadeIn"> ... </div>
+
+<!-- In Edje template, add [data-animate] to start animating only when visible on scroll. -->
+<div data-animate="fadeIn"> ... </div>
+
+<!-- We can also add delay in milisecond -->
+<div data-animate="fadeIn 200"> ... </div> <!-- start animating 200ms after being visible -->
+<div data-animate="fadeIn 400"> ... </div>
+<div data-animate="fadeIn 600"> ... </div>
+```
+
+All these animation properties are available as mixins too:
+
+- animation
+- animation-name
+- animation-duration
+- animation-timing-function
+- animation-delay
+- animation-direction
+- animation-iteration-count
+- animation-fill-mode
+- animation-play-state
+- keyframes(name) { @content }
+
+**OTHER**
+
+```scss
+// PLACEHOLDER
+.my-input {
+  @include placeholder {
+    color: red;
+    font-weight: 700;
+  }
+}
+
+// FLEX
+// only the `display: flex` needs prefix.
+.my-div {
+  @include flex;
+  flex-direction: column;
+  justify-content: center;
+}
+```
