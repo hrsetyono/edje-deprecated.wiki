@@ -1,7 +1,7 @@
-## Font Face
+## Font Faces
 
 ```
-font-face()
+font-faces()
   $name        str
   $files  list
 ```
@@ -9,7 +9,7 @@ font-face()
 Create multiple @font-face declaration.
 
 ```scss
-@include font-face('Droid Sans', (
+@include font-faces('Droid Sans', (
   ("droid-sans.woff", 400, normal),
   ("droid-sans-bold.woff", 700, normal),
   ("droid-sans-italic.woff", 400, italic)
