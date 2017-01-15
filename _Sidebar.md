@@ -18,6 +18,7 @@
 1. [Grid Mixin](Grid-Mixin)
 1. [Adaptive Grid](Adaptive-Grid)
 1. [Tile mixin](Tile-Mixin)
+1. [Typography](Typography-Mixin)
 
 **HELP**
 
