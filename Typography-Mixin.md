@@ -44,8 +44,7 @@ Create responsive font size based on given parameters
 // Second parameter is the EM context, the font size of the parent wrapper
 .my-div3 {
   @include font-sizes(
-    (base: 20px, small: 16px),
-    24px
+    (base: 20px, small: 16px), 24px
   );
 }
 ```
