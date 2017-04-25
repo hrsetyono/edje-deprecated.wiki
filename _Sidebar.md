@@ -23,6 +23,7 @@
 **HELP**
 
 1. [Use in Existing Project](Use-in-Existing-Project)
+1. [Migrating from Ruby version](Migrating-from-Ruby-version-(Edge))
 
 **TEMPLATE DETAILS**
 
