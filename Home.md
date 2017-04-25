@@ -17,20 +17,20 @@ Template generator available as separate package [here](https://github.com/hrset
 
 ## Installation
 
-**1.** Install [Node JS](https://nodejs.org/download/).
+1. Install [Node JS](https://nodejs.org/download/).
 
-**2.** There are 4 global packages required. Run these commands below one by one.
+1. There are 4 global packages required. Run these commands below one by one.
 
-```
-npm publish -g node-sass@3.4.2
-npm publish -g edje
-npm publish -g yo
-npm publish -g generator-edje
-```
+    ```
+    npm install -g node-sass@3.4.2
+    npm install -g edje
+    npm install -g yo
+    npm install -g generator-edje
+    ```
 
-**3.** If you are on Windows, add **NODE_PATH** to your System Variable and set it to **%AppData%/npm/node_modules**.
+1. If you are on Windows, add **NODE_PATH** to your System Variable and set it to **%AppData%/npm/node_modules**.
 
-**4.** Test whether it's successfully installed by running the command `npm`. If not found, try restarting your PC and double-check your `NODE_PATH`. If still doesn't work, run these [4 commands](http://stackoverflow.com/a/9588052/1318622) one by one.
+1. Test whether it's successfully installed by running the command `npm`. If not found, try restarting your PC and double-check your `NODE_PATH`. If still doesn't work, run these [4 commands](http://stackoverflow.com/a/9588052/1318622) one by one.
 
 
 ## Getting Started
