@@ -4,7 +4,8 @@ If you have old Edge project that you want to compile with Node, here's how you 
 
 1. Follow this [installation process](https://github.com/hrsetyono/edje/wiki#installation). But only install `node-sass`, no need for the other.
 
-1. Get these code and put it in your Project's Sass directory: (1) [Compass](https://gist.github.com/hrsetyono/54a0b29d370a101fbef1bde7a1b592c0) and (2) Either [Edge v1](https://gist.github.com/hrsetyono/3930c81101f27c12ff1f7deffde115d1) or [Edge v2](https://gist.github.com/hrsetyono/9e975554548f494041f578abc579eeab). For Compass, change the **image-url** and **font-url** mixin to fit your directory name.
+1. Get these code and put it in your Project's Sass directory: (1) [Compass](https://gist.github.com/hrsetyono/54a0b29d370a101fbef1bde7a1b592c0) and (2) Either [Edge v1](https://gist.github.com/hrsetyono/3930c81101f27c12ff1f7deffde115d1) or [Edge v2](https://gist.github.com/hrsetyono/9e975554548f494041f578abc579eeab).  
+**NOTE**: For Compass, change the **image-url** and **font-url** mixin to fit your directory name.
 
 1. Create **package.json** in your Project's root directory containing this:
     
