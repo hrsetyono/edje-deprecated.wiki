@@ -1,12 +1,15 @@
 ## Font Faces
 
 ```
-font-faces()
-  $name        str
-  $files  list
+font-faces($name, $files)
 ```
 
 Create multiple @font-face declaration.
+
+- `$name` (string) - Font family name
+- `$files` (list) - list of font files, weight, and style (path starting from /assets/fonts/)
+
+**EXAMPLE**
 
 ```scss
 @include font-faces('Droid Sans', (
@@ -19,12 +22,15 @@ Create multiple @font-face declaration.
 ## Font Sizes
 
 ```
-font-sizes()
-  $sizes    list
-  $context  px
+font-sizes($sizes, $context)
 ```
 
-Create responsive font size based on given parameters
+Create responsive font size based on given parameters.
+
+- `$sizes` (list) - Font sizes on various media query breakpoint
+- `$context` (px) *(optional)* - Font size of this element's container. Leave empty if you didn't change that.
+
+**EXAMPLE**
 
 ```scss
 // Base size is 20px, below medium screen is 18px, and so on
@@ -44,7 +50,8 @@ Create responsive font size based on given parameters
 // Second parameter is the EM context, the font size of the parent wrapper
 .my-div3 {
   @include font-sizes(
-    (base: 20px, small: 16px), 24px
+    (base: 20px, small: 16px),
+    24px
   );
 }
 ```
