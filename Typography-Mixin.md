@@ -13,9 +13,17 @@ Create multiple @font-face declaration.
 
 ```scss
 @include font-faces('Droid Sans', (
-  ("droid-sans.woff", 400, normal),
-  ("droid-sans-bold.woff", 700, normal),
+  ("droid-sans.woff", 400),
+  ("droid-sans-bold.woff", 700),
   ("droid-sans-italic.woff", 400, italic)
+));
+```
+
+If there's only one variation, add **trailing comma** after first item to workaround a weird Sass bug:
+
+```scss
+@include font-faces('Bebas Neue', (
+  ("bebas-neueu.woff", 400), // that last comma is crucial to prevent bug
 ));
 ```
 
