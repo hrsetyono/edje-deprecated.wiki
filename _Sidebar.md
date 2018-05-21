@@ -24,6 +24,7 @@
 
 1. [Use in Existing Project](Use-in-Existing-Project)
 1. [Migrating from Ruby version](Migrating-from-Ruby-version-(Edge))
+1. [Migrating to v1.5.0](Migrating-to-v1.5.0)
 
 **TEMPLATE DETAILS**
 
