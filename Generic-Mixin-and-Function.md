@@ -1,3 +1,25 @@
+## Triangle
+
+    triangle( $width, $direction, $color, $height )
+
+Parameters:
+
+- **$width** - The width of triangle .
+- **$direction** (optional) - Either top (default), right, bottom, left, top-right, top-left, bottom-right, bottom-left.
+- **$color** (optional) - Default to main color.
+- **$height** (optional) - If not specified, triangle become equalateral.
+
+Usually used inside **::before** or **::after** like seen below:
+
+```sass
+.my-div::before {
+  @include triangle( 20px, top-right, #110892 ); 
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+```
 
 ## EM Converter
 
@@ -34,9 +56,9 @@ If the base size is not default, pass it as second parameter:
 
 ## Media Query mixin
 
-    below($size)
-    above($size)
-    between($smaller-size, $larger-size)
+    below( $size )
+    above( $size )
+    between( $smaller-size, $larger-size )
 
 The parameter `$size` can accept pixel or keyword. Available keywords are `large`, `medium`, `small`, and `mini`. They correspond to variables defined in setting.
 
