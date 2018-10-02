@@ -29,3 +29,7 @@
 **TEMPLATE DETAILS**
 
 [Read it at our generator's repo](https://github.com/hrsetyono/generator-edje)
+
+**OLD DOC**
+
+1. [Grid System v1](Grid-System-(v1))
