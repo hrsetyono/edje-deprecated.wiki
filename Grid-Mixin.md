@@ -7,9 +7,9 @@
       $collapse (bool)
 
     column()
-      $size     (int) Large sizing
-      $small    (int) Small sizing
-      $mini     (int) Mini sizing
+      $size       (int) Column size for large screen >768px
+      $size_small (int) For small screen <=768px
+      $size_mini  (int) For mini screen <=480px
       
 Custom grid makes the markup cleaner and easier to change.
 
