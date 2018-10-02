@@ -33,3 +33,4 @@
 **OLD DOC**
 
 1. [Grid System v1](Grid-System-(v1))
+1. [Grid Mixin v1](Grid-Mixin-v1)
