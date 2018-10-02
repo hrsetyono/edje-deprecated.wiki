@@ -5,7 +5,7 @@ tile()
   $per_row_small (int) For small screen <=768px
   $per_row_mini  (int) For mini screen <=480px
   $gap           (px) Distance between block
-  $collapse (bool)
+  $collapse      (bool)
 ```
 
 This mixin should only be applied on `<h-tile>` element.
