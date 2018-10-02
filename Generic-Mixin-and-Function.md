@@ -140,7 +140,7 @@ animate()
 
 ```html
 <!-- Add the name as class, in conjunction with `.animated` -->
-<div class="animated fadeIn"> ... </div>
+<div class="animate fadeIn"> ... </div>
 
 <!-- In Edje template, add [data-animate] to start animating only when visible on scroll. -->
 <div data-animate="fadeIn"> ... </div>
@@ -150,19 +150,6 @@ animate()
 <div data-animate="fadeIn 400"> ... </div>
 <div data-animate="fadeIn 600"> ... </div>
 ```
-
-All these animation properties are available as mixins too:
-
-- animation
-- animation-name
-- animation-duration
-- animation-timing-function
-- animation-delay
-- animation-direction
-- animation-iteration-count
-- animation-fill-mode
-- animation-play-state
-- keyframes(name) { @content }
 
 **OTHER**
 
@@ -175,11 +162,16 @@ All these animation properties are available as mixins too:
   }
 }
 
-// FLEX
-// only the `display: flex` needs prefix.
-.my-div {
-  @include flex;
+// DISPLAY-FLEX
+.my-flex {
+  @include display-flex;
   flex-direction: column;
   justify-content: center;
+}
+
+// DISPLAY-GRID
+.my-grid {
+  @include display-grid;
+  grid-template-columns: repeat(12, 1fr);
 }
 ```
