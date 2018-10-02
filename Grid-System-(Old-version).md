@@ -1,3 +1,5 @@
+> This is documentation for v1 Grid. For v2, [visit here](Grid-System)
+
     <h-row>
     <h-column>
     .large-x
