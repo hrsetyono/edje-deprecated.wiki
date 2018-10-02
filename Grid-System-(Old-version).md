@@ -1,4 +1,4 @@
-> This is documentation for v1 Grid. For v2, [visit here](Grid-System)
+> NOTES: This is documentation for old Grid. For latest one, [visit here](Grid-System)
 
     <h-row>
     <h-column>
