@@ -56,10 +56,10 @@ This only works in Edje's template. [Follow this guide](https://github.com/hrset
 **GRID in HTML**
 
 ```html
-<h-row>
-  <h-column class="large-8 small-6"> </h-column>
-  <h-column class="large-4 small-6"> </h-column>
-</h-row>  
+<h-grid>
+  <div class="large-8 small-6"> </div>
+  <div class="large-4 small-6"> </div>
+</h-grid>  
 ```
 
 
