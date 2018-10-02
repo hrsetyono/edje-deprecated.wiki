@@ -2,7 +2,7 @@
     .tile-x
     .small-tile-x
 
-Evenly divides a list into block size. Starts with `h-tile` and all of its children will be a tile.
+Divides blocks into evenly sized portion. Starts with `h-tile` and all of its children will be a tile.
 
 ```html
 <h-tile class="tile-3 small-tile-2">
