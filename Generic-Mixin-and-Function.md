@@ -60,17 +60,15 @@ If the base size is not default, pass it as second parameter:
     above( $size )
     between( $smaller-size, $larger-size )
 
-The parameter `$size` can accept pixel or keyword. Available keywords are `large`, `medium`, `small`, and `mini`. They correspond to variables defined in setting.
+- `$size` - either keyword or number in pixel. Available keywords are `large`, `medium`, `small`, and `mini`. The sizing for those are defined in setting.
 
 ```sass
 p {
-  color: black;
-
-  @include below(medium) {
+  @include above(1000px) {
     color: blue;
   }
 
-  @include below(960px) {
+  @include between(small, medium) {
     color: red;
   }
 
