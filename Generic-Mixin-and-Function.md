@@ -5,7 +5,7 @@
 Parameters:
 
 - **$width** - The width of triangle .
-- **$direction** (optional) - Either top (default), right, bottom, left, top-right, top-left, bottom-right, bottom-left.
+- **$direction** (optional) - Either `top` (default), `right`, `bottom`, `left`, `top-right`, `top-left`, `bottom-right`, `bottom-left`.
 - **$color** (optional) - Default to main color.
 - **$height** (optional) - If not specified, triangle become equalateral.
 
@@ -60,7 +60,7 @@ If the base size is not default, pass it as second parameter:
     above( $size )
     between( $smaller-size, $larger-size )
 
-- `$size` - either keyword or number in pixel. Available keywords are `large`, `medium`, `small`, and `mini`. The sizing for those are defined in setting.
+- **$size** - Can be `large`, `medium`, `small`, `mini`, or number in pixel. The sizing for those keywords are defined in setting.
 
 ```sass
 p {
