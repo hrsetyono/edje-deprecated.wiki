@@ -1,8 +1,8 @@
 ## Triangle
 
-    triangle( $width, $direction, $color, $height )
+Create a triangle shape by manipulating border.
 
-Parameters:
+    triangle( $width, $direction, $color, $height )
 
 - **$width** - The width of triangle .
 - **$direction** (optional) - Either `top` (default), `right`, `bottom`, `left`, `top-right`, `top-left`, `bottom-right`, `bottom-left`.
@@ -23,42 +23,42 @@ Usually used inside **::before** or **::after** like seen below:
 
 ## EM Converter
 
+Convert pixel to EM unit. EM is a value relative to its container's font size.
+
+```
+em( $size, $base );
+```
+
+- **$size** - Number in pixel.
+- **$base** (optional) - The container's font size. Default to Body's font size which is 16px.
+
 ```sass
 .post p {
-  font-size: em(14px);  
-}
-
-// Result
-.post p {
-  font-size: 0.875em;
+  font-size: em(14px); // resulting to 0.875em
 }
 ```
 
-The default em size is 16px. It is defined in variable `$font-size`.
-
-If the base size is not default, pass it as second parameter:
+Below is an example when the context is different. Let's say `h1` font size is 40 px and you want to make bolded text inside it larger:
 
 ```html
 <h1 class="title">
-  Hello <em>World</em>
+  Hello <strong> World </strong>
 </h1>
 ```
 
 ```sass
-.title {
-  font-size: em(40px);
-
-  em {
-    font-size: em(45px, 40px);
-  }
+.title strong {
+  font-size: em(48px, 40px); // resulting to 1.2em
 }
 ```
 
 ## Media Query
 
-    below( $size )
-    above( $size )
-    between( $smaller-size, $larger-size )
+Add block that responds to specific screen size
+
+    below( $size ) { }
+    above( $size ) { }
+    between( $smaller-size, $larger-size ) { }
 
 - **$size** - Can be `large`, `medium`, `small`, `mini`, or number in pixel. The sizing for those keywords are defined in setting.
 
@@ -89,11 +89,13 @@ p {
 
 ## Supports (>2.0)
 
+Add block that responds in specific browser.
+
 ```
-supports( $browser );
+supports( $name ) { }
 ```
 
-Add styles that only run in specific browser. Possible parameters are: `ie`, `firefox`, and `webkit`.
+- **$name** - Browser name. Available keywords are `ie`, `firefox`, and `webkit`. We are currently working on how to differentiate Chrome and Safari
 
 ```sass
 p {
@@ -134,15 +136,17 @@ Added prefix to style that needs it. Available mixins are listed below:
 }
 ```
 
-**ANIMATION**
+**ANIMATE**
 
-```scss
-animate()
-  $name     - the animation name
-  @content  - the keyframes
+Create an animation class and its keyframes.
 
+```
+animate( $name ) { }
+```
 
-// Example
+- **$name** - Name of the animation. We recommend camelcase without space like "fadeInUp". 
+
+```
 @include animate("fadeIn") {
   from {
     opacity: 0;
@@ -155,18 +159,24 @@ animate()
 }
 ```
 
-```html
-<!-- Add the name as class, in conjunction with `.animated` -->
-<div class="animate fadeIn"> ... </div>
+After that, there are 2 ways to apply the animation:
 
-<!-- In Edje template, add [data-animate] to start animating only when visible on scroll. -->
-<div data-animate="fadeIn"> ... </div>
+1. Use it in class together with "animate". It will start animating as soon as the page loads.
 
-<!-- We can also add delay in milisecond -->
-<div data-animate="fadeIn 200"> ... </div> <!-- start animating 200ms after being visible -->
-<div data-animate="fadeIn 400"> ... </div>
-<div data-animate="fadeIn 600"> ... </div>
-```
+    ```html
+    <div class="animate fadeIn"> ... </div>
+    ```
+
+2. Use it in attribute [data-animate]. It will start animating when visible on scroll.
+
+    ```html
+    <div data-animate="fadeIn"> ... </div>
+
+    <!-- Add delay in millisecond -->
+    <div data-animate="fadeIn 200"> ... </div>
+    <div data-animate="fadeIn 400"> ... </div>
+    <div data-animate="fadeIn 600"> ... </div>
+    ```
 
 **OTHER**
 
