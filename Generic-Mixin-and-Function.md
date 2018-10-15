@@ -54,7 +54,7 @@ If the base size is not default, pass it as second parameter:
 }
 ```
 
-## Media Query mixin
+## Media Query
 
     below( $size )
     above( $size )
@@ -87,6 +87,25 @@ p {
 - *Above* means more than (`>`).
 
 - *Between* is inclusive to both (`>= smaller-size` and `<= larger-size`).
+
+
+## Supports (>2.0)
+
+```
+supports( $browser );
+```
+
+Add styles that only run in specific browser. Possible parameters are: `ie`, `firefox`, and `webkit`.
+
+```sass
+p {
+  color: black;
+
+  @include supports(ie) {
+    ...
+  }
+}
+```
 
 ## Clearfix
 
