@@ -22,7 +22,7 @@ Template generator available as separate package [here](https://github.com/hrset
 1. There are 4 global packages required. Run these commands below one by one.
 
     ```
-    npm install -g node-sass@3.4.2
+    npm install -g node-sass
     npm install -g edje
     npm install -g yo
     npm install -g generator-edje
