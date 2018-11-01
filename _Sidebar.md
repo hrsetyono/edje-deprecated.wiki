@@ -10,6 +10,11 @@
 1. [Tile System](Tile-System)
 1. [Visibility](Visibility)
 
+**FUNCTIONAL CSS** (v3.0+)
+
+1. [What is Functional CSS?](Functional-CSS)
+1. [Available Classes](Functional-CSS---Available-Classes)
+
 **SASS**
 
 1. [Sass Structure](Sass-Structure)
