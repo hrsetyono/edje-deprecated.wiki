@@ -39,6 +39,4 @@ Yep that look weird at first. But there are many benefits by doing that such as:
 
 We believe this is a cleaner and more maintainable way of writing CSS.
 
-If you are interested, take a look at all the functional classes provided in Edje framework 3.0:
-
-## Typography
+If you are interested, take a look at all the [available classes here](Functional-CSS---Available-Classes).
