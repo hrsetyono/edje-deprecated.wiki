@@ -1,3 +1,8 @@
+**TABLE OF CONTENTS**
+
+- [Grid System](#grid-system)
+- [Grid Mixin](#grid-mixin)
+
 # Grid System
 
     <h-row>
@@ -98,6 +103,8 @@ It is ignored on small screen unless the small offset is specified.
 ```
 
 ![Edje Grid - Offset](http://cdn.setyono.net/edge/grid-offset.jpg)
+
+-----
 
 # Grid Mixin
 
