@@ -37,7 +37,4 @@
 
 **OLD DOC**
 
-1. [Grid System v1](Grid-System-(v1))
-1. [Grid Mixin v1](Grid-Mixin-v1)
-1. [Tile System v1](Tile-System-(v1))
-1. [Tile Mixin v1](Tile-Mixin-v1)
+1. [Full Docs v1](Full-Docs-v1)
