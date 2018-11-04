@@ -1,4 +1,4 @@
-## Grid System
+# Grid System
 
     <h-row>
     <h-column>
