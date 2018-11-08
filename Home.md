@@ -1,6 +1,6 @@
 # Edje Framework
 
-A lightweight Sass framework for creating website from scratch.
+A Functional Sass framework for creating website from scratch.
 
 Other frameworks offers ready-to-use UI kits, which is a good thing. But when you got someone who designed the mock-up for you, all those shiny blings won't be used.
 
