@@ -17,7 +17,7 @@ Template generator available as separate package [here](https://github.com/hrset
 
 ## Installation
 
-1. Install [Node JS v5.4.1](https://github.com/hrsetyono/edje/wiki#installation).
+1. Install [Node JS](https://nodejs.org/en/download/).
 
 1. There are 4 global packages required. Run these commands below one by one.
 
